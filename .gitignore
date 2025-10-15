@@ -1,0 +1,41 @@
+### Maven ###
+target/
+dependency-reduced-pom.xml
+.mvn/timing.properties
+
+# אל תתעלם מה-Wrapper! צריך אותו בריפו
+!.mvn/wrapper/maven-wrapper.jar
+
+### IntelliJ IDEA / VS Code ###
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+out/
+
+### Logs ###
+*.log
+logs/
+spring.log
+
+### Java ###
+*.class
+hs_err_pid*
+replay_pid*
+
+### OS ###
+.DS_Store
+Thumbs.db
+
+### Spring Boot secrets ###
+# מינימום: התעלם רק מהקובץ הסודי בפועל
+src/main/resources/application.properties
+
+# אם תרצה להתעלם מכל ה-application*.properties ולהשאיר רק example – החלף למטה לשורה הזו:
+# src/main/resources/application-*.properties
+# !src/main/resources/application-example.properties
+
+### (אופציונלי) Node אם תוסיף פרונטאנד
+node_modules/
+dist/
